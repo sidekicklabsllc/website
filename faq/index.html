@@ -94,7 +94,7 @@
           "name": "Will patients know they are talking to an AI?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Samantha introduces herself as the practice's virtual receptionist and never pretends to be a person. In our experience callers care far more about being answered immediately and getting their appointment booked than about who answered. The demo line is the fastest way to judge this for yourself."
+            "text": "Yes. Samantha introduces herself as the practice's virtual receptionist and never pretends to be a person. In our experience callers care far more about being answered immediately and getting their appointment booked than about who answered. The 80-second demo call on the homepage is the fastest way to judge this for yourself."
           }
         },
         {
@@ -205,11 +205,6 @@
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-GVZWT4VLG3');
-    // Demo-line clicks: GA4 outbound-click tracking ignores tel: links, so report them explicitly.
-    document.addEventListener('click', function (e) {
-      var a = e.target.closest && e.target.closest('a[href^="tel:"]');
-      if (a) gtag('event', 'demo_call_click', { phone: a.getAttribute('href').slice(4) });
-    });
   </script>
   <!-- Microsoft Clarity (marketing site only - never on app.samantha-medical.com) -->
   <script type="text/javascript">
@@ -229,7 +224,7 @@
       <label for="nav-toggle" class="nav-toggle-btn" aria-label="Open menu">&#9776;</label>
       <div class="nav-links">
         <a href="/#care">What she does</a>
-        <a href="/#demo">Try her</a>
+        <a href="/#see">Demo</a>
         <a href="/#trust">Safety &amp; trust</a>
         <a href="/faq/">FAQ</a>
         <a href="/#contact">Talk to us</a>
@@ -247,7 +242,7 @@
       <h2>What happens if a caller has a medical emergency?</h2>
       <p>Every call is screened for an emergency before Samantha responds to anything else. If the call is urgent, she tells the caller to hang up and dial 911 and, when configured, brings on-call staff onto the line. She never triages or schedules around an emergency.</p>
       <h2>Will patients know they are talking to an AI?</h2>
-      <p>Yes. Samantha introduces herself as the practice&#x27;s virtual receptionist and never pretends to be a person. The <a href="/#demo">demo line</a> is the fastest way to judge the experience yourself.</p>
+      <p>Yes. Samantha introduces herself as the practice&#x27;s virtual receptionist and never pretends to be a person. The <a href="/#see">80-second demo call</a> is the fastest way to judge the experience yourself.</p>
       <h2>Is Samantha HIPAA compliant? Will you sign a BAA?</h2>
       <p>We sign a Business Associate Agreement before live patient traffic. PHI is processed only on HIPAA-eligible, BAA-covered infrastructure. Staff notifications contain no PHI, logs are redacted, retention is bounded, and startup checks reject unsafe configurations. A full walkthrough is on the <a href="/hipaa-compliant-ai-answering-service/">HIPAA page</a>.</p>
       <h2>Does Samantha give medical advice?</h2>
@@ -274,7 +269,6 @@
       <p>Yes. Patients can text the practice line and get the same scheduling and message-taking, and staff are notified the same zero-PHI way.</p>
       <div class="calc-cta" style="margin-top:3rem">
         <a class="btn btn-primary btn-lg" href="https://calendar.app.google/j9EysiVHDX7L5wWe7" target="_blank" rel="noopener">Book a 15-minute call</a>
-        <p class="demo-note">Or <a href="tel:+13607262645">call the demo line at (360) 726-2645</a> and hear Samantha handle an after-hours call yourself.</p>
       </div>
     </div>
   </main>

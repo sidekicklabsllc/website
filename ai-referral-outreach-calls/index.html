@@ -79,11 +79,6 @@
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-GVZWT4VLG3');
-    // Demo-line clicks: GA4 outbound-click tracking ignores tel: links, so report them explicitly.
-    document.addEventListener('click', function (e) {
-      var a = e.target.closest && e.target.closest('a[href^="tel:"]');
-      if (a) gtag('event', 'demo_call_click', { phone: a.getAttribute('href').slice(4) });
-    });
   </script>
   <!-- Microsoft Clarity (marketing site only - never on app.samantha-medical.com) -->
   <script type="text/javascript">
@@ -103,7 +98,7 @@
       <label for="nav-toggle" class="nav-toggle-btn" aria-label="Open menu">&#9776;</label>
       <div class="nav-links">
         <a href="/#care">What she does</a>
-        <a href="/#demo">Try her</a>
+        <a href="/#see">Demo</a>
         <a href="/#trust">Safety &amp; trust</a>
         <a href="/faq/">FAQ</a>
         <a href="/#contact">Talk to us</a>
@@ -157,7 +152,6 @@
 
       <div class="calc-cta" style="margin-top:3rem">
         <a class="btn btn-primary btn-lg" href="https://calendar.app.google/j9EysiVHDX7L5wWe7" target="_blank" rel="noopener">Book a 15-minute call</a>
-        <p class="demo-note">Or <a href="tel:+13607262645">call the demo line at (360) 726-2645</a> and hear Samantha handle an after-hours call yourself.</p>
       </div>
     </div>
   </main>

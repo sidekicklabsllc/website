@@ -37,11 +37,6 @@
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-GVZWT4VLG3');
-    // Demo-line clicks: GA4 outbound-click tracking ignores tel: links, so report them explicitly.
-    document.addEventListener('click', function (e) {
-      var a = e.target.closest && e.target.closest('a[href^="tel:"]');
-      if (a) gtag('event', 'demo_call_click', { phone: a.getAttribute('href').slice(4) });
-    });
   </script>
   <!-- Microsoft Clarity (marketing site only - never on app.samantha-medical.com) -->
   <script type="text/javascript">
